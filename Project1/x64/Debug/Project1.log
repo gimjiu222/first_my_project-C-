@@ -1,0 +1,4 @@
+﻿  run_study1.cpp
+C:\Users\gimji\OneDrive\바탕 화면\C++\Project1\Project1\run_study1.cpp(30,39): warning C4267: '=': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\gimji\OneDrive\바탕 화면\C++\Project1\Project1\run_study1.cpp(33,27): warning C4267: '+=': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  Project1.vcxproj -> C:\Users\gimji\OneDrive\바탕 화면\C++\Project1\x64\Debug\Project1.exe
